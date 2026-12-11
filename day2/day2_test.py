@@ -1,6 +1,10 @@
-from solution import run
-
+from day2 import run, run_part2
 
 def test():
-    test_input: list[int] = [int(id) for id in open("day1/test.txt", "r").readlines()]
-    #assert run(test_input) == 186276
+    assert run("roygbv") == 11
+    assert run("vbgyor") == 30
+    assert run("vvvvvv") == 35
+
+    assert run_part2("vrvbvg") == 33
+    assert run_part2("groovyyoyo") == 55
+    assert run_part2("roygbvroygbvroygbv") == 103
